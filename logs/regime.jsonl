@@ -123,3 +123,4 @@
 {"timestamp": "2026-11-27T21:09:59.179842+00:00", "regime": "BEAR", "risk_mult": 0.35, "detail": {"spy": 728.86, "sma50": 757.26, "sma200": 733.33, "realized_vol_20d_pct": 32.0}}
 {"timestamp": "2026-11-30T12:11:13.203325+00:00", "regime": "BEAR", "risk_mult": 0.35, "detail": {"spy": 728.86, "sma50": 757.26, "sma200": 733.33, "realized_vol_20d_pct": 32.0}}
 {"timestamp": "2026-12-01T12:11:13.416483+00:00", "regime": "BEAR", "risk_mult": 0.35, "detail": {"spy": 732.13, "sma50": 756.67, "sma200": 733.58, "realized_vol_20d_pct": 31.6}}
+{"timestamp": "2026-12-02T10:45:44.585692+00:00", "regime": "CHOP", "risk_mult": 0.5, "detail": {"spy": 739.16, "sma50": 755.98, "sma200": 733.87, "realized_vol_20d_pct": 31.8}}
