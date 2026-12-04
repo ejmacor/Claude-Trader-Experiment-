@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T22:04:22.491228+00:00",
+  "updated": "2026-12-04T10:36:38.929846+00:00",
   "stages": {
     "eod": {
       "status": "OK",
@@ -11,9 +11,9 @@
     "evening": {
       "status": "OK",
       "detail": "0 taken / 0 rejected / 0 exit(s) reconstructed",
-      "last_run": "2026-12-03T22:04:22.491212+00:00",
-      "last_run_date_et": "2026-12-03",
-      "last_ok": "2026-12-03"
+      "last_run": "2026-12-04T10:36:38.929829+00:00",
+      "last_run_date_et": "2026-12-04",
+      "last_ok": "2026-12-04"
     },
     "morning": {
       "status": "OK",
