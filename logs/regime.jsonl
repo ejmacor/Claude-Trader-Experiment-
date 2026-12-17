@@ -134,3 +134,4 @@
 {"timestamp": "2026-12-14T12:10:48.706228+00:00", "regime": "BEAR", "risk_mult": 0.35, "detail": {"spy": 705.35, "sma50": 748.96, "sma200": 735.32, "realized_vol_20d_pct": 27.3}}
 {"timestamp": "2026-12-15T09:59:55.525444+00:00", "regime": "BEAR", "risk_mult": 0.35, "detail": {"spy": 697.4, "sma50": 747.51, "sma200": 735.38, "realized_vol_20d_pct": 27.4}}
 {"timestamp": "2026-12-16T05:53:37.063711+00:00", "regime": "BEAR", "risk_mult": 0.35, "detail": {"spy": 688.52, "sma50": 745.78, "sma200": 735.39, "realized_vol_20d_pct": 27.0}}
+{"timestamp": "2026-12-17T12:10:50.862030+00:00", "regime": "BEAR", "risk_mult": 0.35, "detail": {"spy": 696.11, "sma50": 744.12, "sma200": 735.47, "realized_vol_20d_pct": 27.4}}
