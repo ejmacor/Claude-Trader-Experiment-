@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T02:01:25.032768+00:00",
+  "updated": "2026-12-21T12:10:51.971848+00:00",
   "stages": {
     "eod": {
       "status": "OK",
@@ -18,23 +18,23 @@
     "morning": {
       "status": "OK",
       "detail": "run started",
-      "last_run": "2026-12-18T17:40:37.603504+00:00",
-      "last_run_date_et": "2026-12-18",
-      "last_ok": "2026-12-18"
+      "last_run": "2026-12-21T12:10:50.206846+00:00",
+      "last_run_date_et": "2026-12-21",
+      "last_ok": "2026-12-21"
     },
     "scan": {
-      "status": "LATE",
-      "detail": "run started 12:40 ET, past the 10:30 entry cutoff \u2014 the pre-market screen is stale; no new entries",
-      "last_run": "2026-12-18T17:40:41.000926+00:00",
-      "last_run_date_et": "2026-12-18",
-      "last_ok": "2026-12-17"
+      "status": "OK",
+      "detail": "0 candidate(s) after filters",
+      "last_run": "2026-12-21T12:10:51.890896+00:00",
+      "last_run_date_et": "2026-12-21",
+      "last_ok": "2026-12-21"
     },
     "preflight": {
       "status": "OK",
       "detail": "0 stop(s) re-armed, 0 stale position(s) closed",
-      "last_run": "2026-12-18T18:20:30.977390+00:00",
-      "last_run_date_et": "2026-12-18",
-      "last_ok": "2026-12-18"
+      "last_run": "2026-12-21T12:10:50.805419+00:00",
+      "last_run_date_et": "2026-12-21",
+      "last_ok": "2026-12-21"
     },
     "midday": {
       "status": "OK",
@@ -44,11 +44,11 @@
       "last_ok": "2026-12-18"
     },
     "execute": {
-      "status": "LATE",
-      "detail": "run started 12:40 ET, past the 10:30 entry cutoff \u2014 the pre-market screen is stale; no new entries",
-      "last_run": "2026-12-18T17:40:41.001316+00:00",
-      "last_run_date_et": "2026-12-18",
-      "last_ok": "2026-12-17"
+      "status": "OK",
+      "detail": "0 trade(s) processed from 0 candidate(s)",
+      "last_run": "2026-12-21T12:10:51.971839+00:00",
+      "last_run_date_et": "2026-12-21",
+      "last_ok": "2026-12-21"
     },
     "weekly_review": {
       "status": "OK",
