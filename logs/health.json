@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T03:28:01.824225+00:00",
+  "updated": "2026-12-30T12:11:07.715016+00:00",
   "stages": {
     "eod": {
       "status": "OK",
@@ -18,23 +18,23 @@
     "morning": {
       "status": "OK",
       "detail": "run started",
-      "last_run": "2026-12-29T12:10:48.351002+00:00",
-      "last_run_date_et": "2026-12-29",
-      "last_ok": "2026-12-29"
+      "last_run": "2026-12-30T12:11:04.538619+00:00",
+      "last_run_date_et": "2026-12-30",
+      "last_ok": "2026-12-30"
     },
     "scan": {
       "status": "OK",
       "detail": "0 candidate(s) after filters",
-      "last_run": "2026-12-29T12:10:50.645922+00:00",
-      "last_run_date_et": "2026-12-29",
-      "last_ok": "2026-12-29"
+      "last_run": "2026-12-30T12:11:07.503431+00:00",
+      "last_run_date_et": "2026-12-30",
+      "last_ok": "2026-12-30"
     },
     "preflight": {
       "status": "OK",
       "detail": "0 stop(s) re-armed, 0 stale position(s) closed",
-      "last_run": "2026-12-29T20:56:35.627311+00:00",
-      "last_run_date_et": "2026-12-29",
-      "last_ok": "2026-12-29"
+      "last_run": "2026-12-30T12:11:06.047919+00:00",
+      "last_run_date_et": "2026-12-30",
+      "last_ok": "2026-12-30"
     },
     "midday": {
       "status": "OK",
@@ -46,9 +46,9 @@
     "execute": {
       "status": "OK",
       "detail": "0 trade(s) processed from 0 candidate(s)",
-      "last_run": "2026-12-29T12:10:50.769291+00:00",
-      "last_run_date_et": "2026-12-29",
-      "last_ok": "2026-12-29"
+      "last_run": "2026-12-30T12:11:07.715005+00:00",
+      "last_run_date_et": "2026-12-30",
+      "last_ok": "2026-12-30"
     },
     "weekly_review": {
       "status": "OK",
